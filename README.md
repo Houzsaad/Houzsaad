@@ -43,8 +43,8 @@ Currently building and improving systems using APIs, authentication, and scalabl
 
 ## 📌 Current Project
 
-**Students Resource Hub (SRH)**
-A platform that helps students discover, upload, and organize academic resources. Built with Django REST Framework and React, featuring secure authentication, resource management, search, filtering, and cloud-based file storage.
+**Students Resource Hub (SRH)** 
+A platform that helps students discover, upload, and organize academic resources. Built with Django REST Framework and React, featuring secure authentication, resource management, search, filtering, and cloud-based file storage. It passed 100 registered users within two days of testing.
 
 ## 🚀 Featured Project
 
@@ -55,11 +55,18 @@ A FinTech platform for airtime and data purchase through third-party APIs, featu
 
 ## 🎯 Currently Learning
 
+## 🎯 Currently Learning
+
+## 🎯 Currently Learning
+
 ![React](https://img.shields.io/badge/REACT-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Redis](https://img.shields.io/badge/REDIS-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Celery](https://img.shields.io/badge/CELERY-37814A?style=for-the-badge&logo=celery&logoColor=white)
+![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![System Design](https://img.shields.io/badge/SYSTEM%20DESIGN-6E40C9?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
 
-Deployment & DevOps • Software Architecture
+Software Architecture
 
 ---
 
