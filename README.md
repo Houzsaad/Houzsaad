@@ -55,10 +55,6 @@ A FinTech platform for airtime and data purchase through third-party APIs, featu
 
 ## 🎯 Currently Learning
 
-## 🎯 Currently Learning
-
-## 🎯 Currently Learning
-
 ![React](https://img.shields.io/badge/REACT-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Redis](https://img.shields.io/badge/REDIS-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Celery](https://img.shields.io/badge/CELERY-37814A?style=for-the-badge&logo=celery&logoColor=white)
